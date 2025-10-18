@@ -1,0 +1,4 @@
+﻿  main.cpp
+C:\Users\HP\source\repos\OOP_Assignment1\OOP_Assignment1\main.cpp(10,12): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\HP\source\repos\OOP_Assignment1\OOP_Assignment1\main.cpp(20,28): warning C4305: 'argument': truncation from 'double' to 'float'
+  OOP_Assignment1.vcxproj -> C:\Users\HP\source\repos\OOP_Assignment1\x64\Debug\OOP_Assignment1.exe
